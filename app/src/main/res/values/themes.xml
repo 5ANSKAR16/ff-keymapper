@@ -77,7 +77,7 @@
     </style>
 
     <!-- Chip style -->
-    <style name="Widget.FreeFireKeyMapper.Chip" parent="Widget.Material3.Chip.Entry">
+    <style name="Widget.FreeFireKeyMapper.Chip" parent="Widget.Material3.Chip">
         <item name="chipBackgroundColor">@color/surface_variant</item>
         <item name="android:textColor">@color/text_primary</item>
     </style>
