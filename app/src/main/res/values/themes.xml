@@ -1,0 +1,97 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.FreeFireKeyMapper" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Window -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- No ActionBar variant -->
+    <style name="Theme.FreeFireKeyMapper.NoActionBar" parent="Theme.FreeFireKeyMapper">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Editor theme (fullscreen) -->
+    <style name="Theme.FreeFireKeyMapper.Editor" parent="Theme.FreeFireKeyMapper.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Dialog theme -->
+    <style name="Theme.FreeFireKeyMapper.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:windowBackground">@color/surface</item>
+    </style>
+
+    <!-- Toolbar style -->
+    <style name="Widget.FreeFireKeyMapper.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextColor">@color/text_primary</item>
+        <item name="subtitleTextColor">@color/text_secondary</item>
+    </style>
+
+    <!-- Button styles -->
+    <style name="Widget.FreeFireKeyMapper.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+    </style>
+
+    <style name="Widget.FreeFireKeyMapper.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.FreeFireKeyMapper.Button.Danger" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/error</item>
+        <item name="android:textColor">@color/on_primary</item>
+    </style>
+
+    <!-- FAB style -->
+    <style name="Widget.FreeFireKeyMapper.FloatingActionButton" parent="Widget.Material3.FloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/on_primary</item>
+    </style>
+
+    <!-- Chip style -->
+    <style name="Widget.FreeFireKeyMapper.Chip" parent="Widget.Material3.Chip.Entry">
+        <item name="chipBackgroundColor">@color/surface_variant</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Switch style -->
+    <style name="Widget.FreeFireKeyMapper.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="trackColor">@color/primary</item>
+        <item name="thumbColor">@color/on_primary</item>
+    </style>
+
+    <!-- SeekBar style -->
+    <style name="Widget.FreeFireKeyMapper.SeekBar" parent="Widget.Material3.SeekBar">
+        <item name="trackColor">@color/surface_variant</item>
+        <item name="thumbColor">@color/primary</item>
+        <item name="tickColor">@color/divider</item>
+    </style>
+</resources>

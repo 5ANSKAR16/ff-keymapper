@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add_joystick"
+        android:icon="@android:drawable/ic_media_play"
+        android:title="@string/add_joystick"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_add_mouse_look"
+        android:icon="@android:drawable/ic_menu_mylocation"
+        android:title="@string/add_mouse_look"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_reset_layout"
+        android:icon="@android:drawable/ic_menu_revert"
+        android:title="@string/reset_layout"
+        app:showAsAction="never" />
+
+</menu>

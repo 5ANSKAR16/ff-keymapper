@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_variant">#5A52D6</color>
+    <color name="primary_dark">#4A42B8</color>
+    <color name="primary_light">#8B85FF</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#00D4AA</color>
+    <color name="secondary_variant">#00B894</color>
+    <color name="on_secondary">#000000</color>
+
+    <!-- Background Colors -->
+    <color name="background">#1A1A2E</color>
+    <color name="surface">#16213E</color>
+    <color name="surface_variant">#1F4068</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#00D4AA</color>
+    <color name="warning">#FFD93D</color>
+    <color name="error">#FF6B6B</color>
+    <color name="info">#4D96FF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_disabled">#666666</color>
+
+    <!-- Divider -->
+    <color name="divider">#333333</color>
+
+    <!-- Overlay Colors -->
+    <color name="overlay_bg">#CC000000</color>
+    <color name="overlay_control_bg">#80FFFFFF</color>
+    <color name="overlay_selection">#FF00FF00</color>
+
+    <!-- Editor Colors -->
+    <color name="editor_bg">#80000000</color>
+    <color name="grid_line">#40FFFFFF</color>
+    <color name="handle_bg">#FFFFFFFF</color>
+    <color name="handle_border">#FF000000</color>
+
+    <!-- Control Type Colors -->
+    <color name="control_tap">#80FF6B6B</color>
+    <color name="control_hold">#804ECDC4</color>
+    <color name="control_joystick">#80FFE66D</color>
+    <color name="control_mouse_look">#80A8E6CF</color>
+    <color name="control_left_click">#80FF8B94</color>
+    <color name="control_right_click">#80FFD93D</color>
+    <color name="control_scroll">#806BCB77</color>
+    <color name="control_multi_key">#804D96FF</color>
+    <color name="control_custom">#80FF6B6B</color>
+</resources>
