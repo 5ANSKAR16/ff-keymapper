@@ -70,28 +70,9 @@
         <item name="android:textColor">@color/on_primary</item>
     </style>
 
-    <!-- FAB style -->
-    <style name="Widget.FreeFireKeyMapper.FloatingActionButton" parent="Widget.Material3.FloatingActionButton">
-        <item name="backgroundTint">@color/primary</item>
-        <item name="tint">@color/on_primary</item>
-    </style>
-
-    <!-- Chip style -->
-    <style name="Widget.FreeFireKeyMapper.Chip" parent="Widget.Material3.Chip.Entry">
-        <item name="chipBackgroundColor">@color/surface_variant</item>
-        <item name="android:textColor">@color/text_primary</item>
-    </style>
-
     <!-- Switch style -->
     <style name="Widget.FreeFireKeyMapper.Switch" parent="Widget.Material3.CompoundButton.Switch">
         <item name="trackColor">@color/primary</item>
         <item name="thumbColor">@color/on_primary</item>
-    </style>
-
-    <!-- SeekBar style -->
-    <style name="Widget.FreeFireKeyMapper.SeekBar" parent="Widget.Material3.SeekBar">
-        <item name="trackColor">@color/surface_variant</item>
-        <item name="thumbColor">@color/primary</item>
-        <item name="tickColor">@color/divider</item>
     </style>
 </resources>
